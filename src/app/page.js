@@ -71,7 +71,7 @@ export default function Home() {
         <div className="mt-10">
 
           <p className="text-xs font-bold uppercase tracking-[0.25em] text-white sm:text-sm sm:tracking-[0.35em]">
-            Something Best Is Coming
+            Something Big Is Coming For Sports
           </p>
 
           <p className="mt-4 text-[9px] font-medium uppercase tracking-[0.4em] text-gray-500 sm:text-[10px]">
